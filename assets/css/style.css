@@ -241,7 +241,7 @@ main > [data-group] { display: flex; flex-direction: column; gap: 32px; }
 .repo-head h2 a { color: var(--ink); }
 .repo-tags { display: flex; flex-wrap: wrap; gap: 6px; color: var(--muted); }
 .repo-tags span { border: 1px solid var(--line); padding: 0 6px; border-radius: 3px; }
-.repo .btn { align-self: flex-start; margin-top: auto; }
+.repo-links { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-top: auto; }
 
 /* Service / CV tables */
 .feature { background: var(--surface); border: 1px solid var(--line); border-left: 0; border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 10px; max-width: 52rem; scroll-margin-top: 80px; }

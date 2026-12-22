@@ -9,7 +9,7 @@
   {% for c in code %}
   <article class="repo">
     <div class="repo-head">
-      <span class="tag">{{ 'Dataset' if c.kind == 'data' else 'Code' }}</span>
+      <span class="tag">{{ 'Dataset' if c.kind == 'data' else ('Code & data' if c.kind == 'code-data' else 'Code') }}</span>{% if c.availability %} <span class="tag tag-status">{{ c.availability }}</span>{% endif %}
       <h2><a href="{{ c.url }}">{{ c.name }}</a></h2>
     </div>
     <p>{{ c.description }}</p>
@@ -18,7 +18,10 @@
     <h3 class="sub">Cite</h3>
     <ol class="pubs compact">{% for p in c.paper_objs %}{{ pub(p, show_id=false) }}{% endfor %}</ol>
     {% endif %}
-    <a class="btn ghost" href="{{ c.url }}">View on GitHub</a>
+    <p class="repo-links">
+      <a class="btn ghost" href="{{ c.url }}">View on GitHub</a>
+      {% if c.zenodo %}<a class="btn ghost" href="https://doi.org/{{ c.zenodo }}">Zenodo archive</a> <span class="doi mono">doi:{{ c.zenodo }}</span>{% endif %}
+    </p>
   </article>
   {% endfor %}
 </div>

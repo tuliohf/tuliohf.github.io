@@ -23,3 +23,11 @@
   description: Python codes to analyse LAMMPS trajectories of water and Na⁺ in Na-montmorillonite interlayers. They fit the mean squared displacement with a two-crossover subdiffusion model and compute van Hove functions, intermediate scattering functions, non-Gaussian parameters, residence times, time-averaged MSD and ergodicity breaking, and jump and waiting-time statistics. Includes synthetic test trajectories.
   tags: [Python, LAMMPS, anomalous diffusion, clays]
   papers: [J67]
+- name: CSH-flexible-foil-CG
+  kind: code-data
+  url: https://github.com/tuliohf/CSH-flexible-foil-CG
+  zenodo: 10.5281/zenodo.25458761
+  availability: Public upon publication
+  description: Analysis codes, the tabulated interfoil potential and the reduced numerical data for the coarse-grained model of the C–S–H gel built from multisite flexible foils, used to study its mesostructure and nonaffine elasticity. Archived on Zenodo and maintained on GitHub; both become public when the paper is published.
+  tags: [coarse-grained, LAMMPS, C-S-H, mesostructure]
+  papers: [J73]
