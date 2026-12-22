@@ -29,12 +29,12 @@
 </div>
 
 <div data-group="all">
-  {% if pending %}
+  {% for label, items in pending_groups %}
   <section class="pub-section">
-    <h2 class="year">Submitted</h2>
-    <ol class="pubs">{% for p in pending %}{{ pub(p) }}{% endfor %}</ol>
+    <h2 class="year">{{ label }} <span class="count mono">{{ items|length }}</span></h2>
+    <ol class="pubs">{% for p in items %}{{ pub(p) }}{% endfor %}</ol>
   </section>
-  {% endif %}
+  {% endfor %}
   {% for y, items in years.items() %}
   <section class="pub-section">
     <h2 class="year">{{ y }} <span class="count mono">{{ items|length }}</span></h2>

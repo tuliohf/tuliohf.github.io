@@ -76,7 +76,12 @@ def main():
 
     journal = [p for p in pubs if p["type"] == "journal"]
     published = [p for p in journal if p["status"] in ("published", "in press")]
-    pending = [p for p in journal if p["status"] in ("under review", "under revision")]
+    pending = [p for p in journal if p["status"] in ("under review", "under revision", "in preparation")]
+    pending_groups = [(label, [p for p in journal if p["status"] == st])
+                      for st, label in (("under revision", "Under revision"),
+                                        ("under review", "Under review"),
+                                        ("in preparation", "In preparation"))]
+    pending_groups = [(l, items) for l, items in pending_groups if items]
     years = OrderedDict()
     for p in sorted(published, key=lambda p: (-(p.get("year") or 0), -int(p["id"][1:]))):
         years.setdefault(p["year"], []).append(p)
@@ -87,7 +92,7 @@ def main():
         site=site, pubs=pubs, projects=projects, team=team, cv=cv, code=code,
         recent=sorted(published, key=lambda p: -int(p["id"][1:]))[:5],
         selected=[p for p in journal if p.get("selected")],
-        years=years, pending=pending,
+        years=years, pending=pending, pending_groups=pending_groups,
         chapters=[p for p in pubs if p["type"] == "chapter"],
         theses=[p for p in pubs if p["type"] == "thesis"],
         n_journal=len(published), marks=MARKS,

@@ -1,19 +1,64 @@
 # Publications — edit by hand. Newest first within each type.
-# Fields: id, type (journal|chapter|thesis), status (published|in press|under revision|under review),
+# Fields: id, type (journal|chapter|thesis), status (published|in press|under revision|under review|in preparation),
 #         year, selected (true → shown in 'Selected' + homepage), title, authors, journal, details, doi, url, note,
 #         oa (true → 'Open access' tag), hal (URL of the HAL author version → 'HAL' tag)
 # Author markers: # postdoc, * PhD student, ** Master student, *** undergraduate (supervised by T. Honorio)
 
+- id: J80
+  type: journal
+  status: in preparation
+  title: 'M-S-H atomic structures'
+  authors: Honorio, T.; Masara, F.#; Bernard, E.; Charpentier, T.
+- id: J79
+  type: journal
+  status: in preparation
+  title: 'Why simple electrostatic descriptors succeed and fail in AFm phase stability'
+  authors: Tararushkin, E.V.; Smirnov, G.S.; Honorio, T.
+- id: J78
+  type: journal
+  status: in preparation
+  title: 'Coexistence of ASR products and C-(N/K)-S-H'
+  authors: Dias Reis, E.#; Razki, S.*; Charpentier, T.; Benboudjema, F.; Honorio, T.
+- id: J77
+  type: journal
+  status: in preparation
+  title: 'Data management challenges and emerging solutions for machine learning applications in concrete technology'
+  authors: Fujimoto, S.; Patel, R.; Harbouz, I.; Li, Y.; Ukrainczyk, N.; Czarnecki, S.; Hilloulin, B.; Honorio, T.; Li, Z.; Zhang, Z.; Fui, J.P.S.; Mohammadi-Firouz, R.; Marani, A.; Nehdi, M.; Nunes, S.
+- id: J76
+  type: journal
+  status: in preparation
+  title: 'Towards trustworthy machine learning for concrete mechanical properties: a critical review and recommendations by RILEM TC 315-DCS'
+  authors: Congro, M.; Souza, L.; Abreu, R.; Honorio, T.; Firouz, R.M.; Zahabizadeh, B.; Pei, J.; Yasir, S.; Taffese, W.; Šavija, B.; Marani, A.; Nehdi, M.; Nunes, S.B.
+- id: J75
+  type: journal
+  status: in preparation
+  title: 'Thermodynamically and structurally consistent atomic models of C-S-H for various Ca/Si and water content. Part I: structure, validation and properties'
+  authors: Honorio, T.; Saeki, N.*; Barthélemy, J.F.; Maruyama, I.
+- id: J74
+  type: journal
+  status: in preparation
+  title: 'Thermodynamically and structurally consistent atomic models of C-S-H for various Ca/Si and water content. Part II: thermodynamic models of C-S-H informed by molecular simulations (CSHssMD and CSHdpMD)'
+  authors: Honorio, T.; Saeki, N.*; Barthélemy, J.F.; Maruyama, I.
+- id: J73
+  type: journal
+  status: under review
+  title: 'Mesostructure and nonaffine elasticity of C–S–H gel from multisite flexible-foil coarse-grained simulations'
+  authors: Honorio, T.
+- id: J72
+  type: journal
+  status: under review
+  title: 'Sorption-induced deformation of ASR products from molecular simulations'
+  authors: Dias Reis, E.#; Benboudjema, F.; Honorio, T.
 - id: J71
   type: journal
   status: under review
-  title: 'Transport properties of mortar affected by ASR: a multiscale approach combining thermodynamic modeling and micromechanics'
-  authors: Razki, S.*; Bourdot, A.; Benboudjema, F.; Honorio, T.
+  title: 'A taxonomy of alkali–silica reaction products and implications for concrete expansion'
+  authors: Honorio, T.
 - id: J70
   type: journal
-  status: under review
-  title: 'Atomistic modelling of AFm phases: interlayer structure, anion exchange, and the electrostatic origin of solubility'
-  authors: Tararushkin, E.V.; Smirnov, G.S.; Honorio, T.
+  status: under revision
+  title: 'Transport properties of mortar affected by ASR: a multiscale approach combining thermodynamic modeling and micromechanics'
+  authors: Razki, S.*; Bourdot, A.; Benboudjema, F.; Honorio, T.
 - id: J68
   type: journal
   status: published
